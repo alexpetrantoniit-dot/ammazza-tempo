@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./css/style.css">
+        <title>Ammazza Tempo</title>
+    </head>
+    <body>
+        <section id="schermata-iniziale">
+            <h1>Benvenuto! Sei pronto a giocare?</h1>
+            <div class="bottoni-scelta">
+                <button id="btn-si" type="button">SI</button>
+                <button id="btn-no" type="button" class="btn-no">NO</button>
+            </div>
+        </section>
+
+        <section id="schermata-nome" class="hidden">
+            <h1>Come ti chiami?</h1>
+            <form id="form-nome">
+                <input
+                    type="text"
+                    id="input-nome"
+                    placeholder="Scrivi il tuo nome..."
+                    maxlength="15"
+                    required
+                >
+                <button type="submit">Continua</button>
+            </form>
+        </section>
+
+        <section id="schermata-saluti" class="hidden">
+            <h1>Alla prossima!</h1>
+            <p class="testo-secondario">Evidentemente non eri poi così pronto.</p>
+            <button id="btn-torna-inizio" type="button" class="btn-secondario">Torna all'inizio</button>
+        </section>
+
+        <section id="schermata-hub" class="hidden hub-section">
+            <div class="hub-header">
+                <div class="hub-saluti-blocco">
+                    <p id="saluto-utente">Ciao, Nome!</p>
+                    <h2>Fai la tua scelta</h2>
+                </div>
+
+                <div class="hub-controlli-dx">
+                    <span id="punti-utente">0 pt</span>
+                    <button
+                        id="btn-hamburger"
+                        type="button"
+                        class="btn-hamburger"
+                        aria-label="Apri filtri giochi"
+                        aria-expanded="false"
+                    >
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="menu-filtri" class="menu-filtri hidden">
+                <button type="button" class="filtro-item active" data-categoria="tutti">Tutti</button>
+                <button type="button" class="filtro-item" data-categoria="riflessi">Riflessi</button>
+                <button type="button" class="filtro-item" data-categoria="logica">Logica</button>
+                <button type="button" class="filtro-item" data-categoria="arcade">Arcade</button>
+            </div>
+
+            <div class="hub-corpo">
+                <div id="griglia-giochi" class="griglia-giochi"></div>
+                <div class="track-laterale" aria-hidden="true">
+                    <span class="thumb-laterale"></span>
+                </div>
+            </div>
+
+            <button id="btn-esci" type="button" class="btn-secondario btn-esci">Esci</button>
+        </section>
+
+        <script src="./js/script.js"></script>
+    </body>
+</html>
